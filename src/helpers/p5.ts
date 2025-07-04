@@ -10,17 +10,4 @@ export default function sketch(p5: P5CanvasInstance) {
 
   p5.draw = () => {
   };
-
-  p5.mousePressed = () => {
-    if(p5.mouseButton !== p5.LEFT) return;
-    console.log(p5.mouseButton);
-  };
-
-  p5.mouseReleased = () => {
-    if(p5.mouseButton !== p5.LEFT) return;
-  };
-
-  p5.mouseDragged = () => {
-    if(p5.mouseButton !== p5.LEFT) return;
-  };
 };
